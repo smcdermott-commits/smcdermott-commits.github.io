@@ -1,7 +1,7 @@
 ---
 layout: post
 title: Notion → Google Calendar Sync
-order: 2
+order: 4
 description: Built a Python integration that turns Notion coursework deadlines into automatically maintained Google Calendar events, with course-aware scheduling and recovery from stale event links.
 skills:
   - Python
